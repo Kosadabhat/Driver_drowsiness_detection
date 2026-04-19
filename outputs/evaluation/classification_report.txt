@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+        open     0.0000    0.0000    0.0000       109
+      closed     0.0000    0.0000    0.0000       109
+        yawn     0.3481    0.5046    0.4120       109
+     no_yawn     0.1000    0.0550    0.0710       109
+
+    accuracy                         0.1399       436
+   macro avg     0.1120    0.1399    0.1207       436
+weighted avg     0.1120    0.1399    0.1207       436

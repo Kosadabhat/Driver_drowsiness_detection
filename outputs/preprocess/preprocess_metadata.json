@@ -1,0 +1,17 @@
+{
+  "dataset_root": "C:\\Users\\kosada bhat\\Desktop\\DLFA\\dataset",
+  "image_size": [
+    64,
+    64
+  ],
+  "batch_size": 32,
+  "num_classes": 4,
+  "class_indices": {
+    "Closed": 0,
+    "Open": 1,
+    "no_yawn": 2,
+    "yawn": 3
+  },
+  "train_samples": 2029,
+  "val_samples": 435
+}
